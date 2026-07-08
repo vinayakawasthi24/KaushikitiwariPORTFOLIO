@@ -1,0 +1,210 @@
+:root {
+    --dark-pink: #2D0B14;
+    --accent-pink: #E94560;
+    --bright-pink-glow: #FF65A3;
+    --cream: #FAF5F6;
+    --card-bg: #411220;
+}
+
+body {
+    font-family: 'Inter', sans-serif;
+    background-color: var(--cream);
+    color: var(--dark-pink);
+    scroll-behavior: smooth;
+}
+
+.font-serif-custom {
+    font-family: 'Merriweather', serif;
+}
+
+.hero-section {
+    background-color: var(--dark-pink);
+    background-image: linear-gradient(135deg, #2D0B14 0%, #1A050B 100%);
+}
+
+.text-outline {
+    color: transparent;
+    -webkit-text-stroke: 1.5px var(--accent-pink);
+    opacity: 0.85;
+    letter-spacing: 0.02em;
+}
+
+.text-dark-pink { color: var(--dark-pink); }
+.text-accent-pink { color: var(--accent-pink); }
+.bg-cream { background-color: var(--cream); }
+
+.nav-link {
+    color: #FCE7EC;
+    transition: color 0.2s ease;
+}
+.nav-link:hover {
+    color: var(--bright-pink-glow);
+}
+
+.cta-button-top {
+    background-color: var(--accent-pink);
+    color: white;
+}
+.cta-button-top:hover {
+    background-color: var(--bright-pink-glow);
+}
+
+.hero-image-container {
+    border: 1px solid rgba(255, 101, 163, 0.2);
+    transition: transform 0.4s ease;
+}
+.hero-image-container:hover {
+    transform: scale(1.02);
+}
+
+/* Reveal on scroll animation */
+.reveal {
+    opacity: 0;
+    transform: translateY(18px) scale(0.995);
+    transition: opacity 700ms cubic-bezier(.2,.9,.22,1), transform 700ms cubic-bezier(.2,.9,.22,1);
+    will-change: opacity, transform;
+}
+.reveal.visible {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+}
+
+/* directional reveals */
+.reveal-left { transform: translateX(-28px) translateY(10px) scale(0.995); }
+.reveal-right { transform: translateX(28px) translateY(10px) scale(0.995); }
+.reveal-left.visible, .reveal-right.visible { transform: translateX(0) translateY(0) scale(1); }
+
+/* Parallax image subtle movement */
+.parallax-img {
+    transform: translateY(0);
+    transition: transform 0.12s linear;
+}
+
+/* Page load subtle fade */
+body.page-loaded { opacity: 1; transition: opacity 600ms ease-in; }
+body { opacity: 0; }
+
+/* Scroll progress bar */
+#scroll-progress {
+    position: fixed;
+    top: 0;
+    left: 0;
+    height: 4px;
+    width: 0%;
+    background: linear-gradient(90deg, var(--accent-pink), var(--bright-pink-glow));
+    z-index: 1200;
+    transition: width 120ms linear;
+}
+
+/* Connect section styling */
+.connect-section {
+    background: linear-gradient(180deg, rgba(65,18,32,0.95) 0%, rgba(45,11,20,0.95) 100%);
+    box-shadow: 0 10px 30px rgba(16,6,10,0.35);
+    position: relative;
+    overflow: hidden;
+}
+.connect-section h4 { color: #fff; }
+.connect-section p { color: rgba(255, 201, 211, 0.9); }
+
+/* CTA connect button: invert to white on hover with dark pink text */
+.cta-connect {
+    background-color: var(--accent-pink);
+    color: #fff;
+    transition: background-color 180ms ease, color 180ms ease, transform 180ms ease, box-shadow 180ms ease;
+}
+.cta-connect:hover {
+    background-color: #ffffff;
+    color: var(--dark-pink);
+    box-shadow: 0 12px 30px rgba(65,18,32,0.18);
+    transform: translateY(-4px);
+}
+
+
+/* Hero enhancements */
+.hero-section { position: relative; overflow: hidden; }
+.gradient-name {
+    background: linear-gradient(90deg, #fff 0%, #FFD6E3 40%, #FFE6F0 100%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    text-shadow: 0 6px 18px rgba(16,6,10,0.25);
+}
+.hero-tagline { font-size: 0.95rem; color: rgba(255,215,230,0.92); margin-top:0.5rem; margin-bottom:1.5rem; }
+.hero-cta {
+    background: linear-gradient(90deg, var(--accent-pink), var(--bright-pink-glow));
+    color: white;
+    transition: transform .18s ease, box-shadow .18s ease, background .18s ease;
+    display: inline-block;
+    margin-top: 0.75rem;
+}
+
+@media (max-width: 768px) {
+    .hero-tagline { margin-bottom: 1rem; font-size: 0.95rem; }
+    .hero-cta { margin-top: 0.6rem; }
+}
+.hero-cta:hover { transform: translateY(-3px); box-shadow: 0 12px 30px rgba(233,69,96,0.22); }
+
+/* Decorative blobs */
+.hero-decor { position: absolute; inset: 0; z-index: 0; pointer-events: none; }
+.hero-decor .blob { position: absolute; border-radius: 50%; filter: blur(40px); opacity: 0.55; mix-blend-mode: screen; }
+.hero-decor .b1 { width: 360px; height: 360px; background: radial-gradient(circle at 30% 30%, rgba(255,101,163,0.18), transparent 40%); left: -6%; top: -12%; animation: floatA 8s ease-in-out infinite; }
+.hero-decor .b2 { width: 220px; height: 220px; background: radial-gradient(circle at 50% 40%, rgba(233,69,96,0.12), transparent 40%); right: -8%; top: 8%; animation: floatB 10s ease-in-out infinite; }
+.hero-decor .b3 { width: 140px; height: 140px; background: radial-gradient(circle at 50% 50%, rgba(255,165,200,0.10), transparent 40%); left: 20%; bottom: -6%; animation: floatC 7s ease-in-out infinite; }
+
+@keyframes floatA { 0%{transform:translateY(0) rotate(0)}50%{transform:translateY(12px) rotate(4deg)}100%{transform:translateY(0) rotate(0)} }
+@keyframes floatB { 0%{transform:translateY(0) rotate(0)}50%{transform:translateY(-10px) rotate(-3deg)}100%{transform:translateY(0) rotate(0)} }
+@keyframes floatC { 0%{transform:translateY(0) rotate(0)}50%{transform:translateY(8px) rotate(2deg)}100%{transform:translateY(0) rotate(0)} }
+
+/* Bring hero content above blobs */
+.hero-section > .grid, .hero-section header { position: relative; z-index: 10; }
+.hero-image-container { transition: transform 0.45s cubic-bezier(.2,.9,.3,1), box-shadow 0.45s; }
+.hero-image-container:hover { transform: translateY(-6px) rotate(-0.6deg) scale(1.03); box-shadow: 0 30px 80px rgba(16,6,10,0.45); }
+
+.star-accent {
+    color: var(--bright-pink-glow);
+}
+
+.scroll-badge {
+    background-color: var(--bright-pink-glow);
+    color: var(--dark-pink);
+}
+.scroll-badge:hover {
+    transform: translate(-50%, 50%) scale(1.08);
+}
+
+.experience-box {
+    background-color: var(--card-bg);
+    background-image: linear-gradient(145deg, #411220 0%, #2D0B14 100%);
+}
+
+.skill-tag {
+    background-color: rgba(255, 255, 255, 0.1);
+    border: 1px solid rgba(255, 255, 255, 0.2);
+}
+
+.display-card {
+    position: relative;
+    background-color: #3B0E1B;
+    border: 1px solid rgba(255, 101, 163, 0.25);
+}
+
+.badge-pill {
+    background-color: var(--accent-pink);
+    color: white;
+}
+
+.work-image-wrapper {
+    border: 1px solid rgba(233, 69, 96, 0.15);
+    box-shadow: 0 10px 30px -15px rgba(45, 11, 20, 0.2);
+}
+
+.footer-container {
+    background-color: #1A050B;
+}
+
+.software-icon-chip {
+    transition: transform 0.2s ease;
+    cursor: pointer;
+}
+.software-icon-chip:hover {
+    transform: translateY(-3px);
+}

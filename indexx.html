@@ -1,0 +1,352 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kaushiki | Portfolio</title>
+    <!-- Tailwind CSS CDN for structure -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Merriweather:wght@300;400;700;900&family=Inter:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+    <!-- Link to external CSS stylesheet -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="overflow-x-hidden">
+
+    <!-- ================= SECTION 1: HERO (Deep Luxury Pink / Plum) ================= -->
+    <section class="hero-section text-cream min-h-screen relative flex flex-col justify-between p-6 md:p-12">
+        <!-- Header -->
+        <header class="flex justify-between items-center w-full z-10">
+            <div class="flex items-center space-x-3 font-serif-custom text-xl font-bold tracking-wide">
+                <img src="image/Screenshot (260).png" alt="Logo" class="w-8 h-8 rounded-full object-cover border border-pink-400">
+                <span class="text-white">Kaushiki</span>
+            </div>
+            <nav class="hidden md:flex space-x-8 text-sm uppercase tracking-wider font-medium">
+                <a href="#about" class="nav-link">About me</a>
+                <a href="#resume" class="nav-link">Resume</a>
+                <a href="#work" class="nav-link">Work</a>
+            </nav>
+            <a href="https://wa.me/918103033594?text=Hi%20Kaushiki%2C%20I%27d%20like%20to%20connect." target="_blank" rel="noopener noreferrer" class="cta-button-top font-semibold px-5 py-2 rounded-full text-sm transition">Get in touch!</a>
+        </header>
+
+        <!-- Main Hero Content Grid -->
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 my-auto pt-12 relative z-10 items-center">
+            <!-- Left Side: Visual Image Box -->
+            <div class="lg:col-span-5 relative flex items-center justify-center">
+                <span class="absolute -top-6 -left-4 star-accent text-4xl">✦</span>
+                <span class="absolute top-6 -left-8 star-accent text-2xl opacity-70">✦</span>
+                
+                <div class="hero-image-container reveal w-full aspect-[4/5] rounded-tl-[100px] rounded-br-[100px] overflow-hidden relative shadow-2xl group">
+                    <img src="image/Screenshot (260).png" alt="Kaushiki Portrait" class="parallax-img w-full h-full object-cover filter contrast-105 brightness-95">
+                    <div class="absolute inset-0 bg-gradient-to-t from-black/80 via-transparent to-transparent"></div>
+                    <div class="absolute bottom-0 left-0 right-0 p-6">
+                        <p class="text-xs text-stone-200 max-w-xs leading-relaxed font-sans">
+                            I approach user experiences and brand challenges rationally, crafting sleek, human-centric layouts that elevate modern web workflows.
+                        </p>
+                    </div>
+                </div>
+                <span class="absolute -bottom-4 right-8 star-accent text-3xl">✦</span>
+            </div>
+
+            <!-- Right Side: Redesigned Bold Typography Structure -->
+            <div class="lg:col-span-7 flex flex-col justify-center space-y-1 select-none reveal">
+                <span class="font-mono text-xs uppercase tracking-[0.3em] text-bright-pink-glow font-bold mb-2 block">// Creative UI Developer</span>
+                <h1 class="font-serif-custom text-5xl md:text-7xl lg:text-8xl font-extrabold uppercase leading-none tracking-tight text-white">Hello,</h1>
+                <h1 class="font-serif-custom text-5xl md:text-7xl lg:text-8xl font-extrabold uppercase leading-none tracking-tight text-outline italic">I Am</h1>
+                
+                <div class="py-4 my-2 border-y border-pink-500/20 max-w-md grid grid-cols-3 gap-2 text-[11px] font-mono tracking-wide text-pink-200">
+                    <p><span class="text-accent-pink font-bold block"></span> /kaushiki_design</p>
+                    <p><span class="text-accent-pink font-bold block"></span> @kaushiki.creative</p>
+                    <p><span class="text-accent-pink font-bold block"></span> /in/kaushiki</p>
+                </div>
+                
+                <h1 class="font-serif-custom text-6xl md:text-8xl lg:text-9xl font-extrabold uppercase leading-none tracking-tight text-white relative gradient-name">
+                    Kaushiki
+                </h1>
+                <p class="hero-tagline text-sm text-pink-200/80 mt-4 max-w-lg font-sans">Designing bold digital products and visual identities that resonate across screens and print.</p>
+                <div class="mt-6">
+                    <a href="#work" class="hero-cta inline-block font-mono text-xs uppercase tracking-wider font-bold px-6 py-3 rounded-full">View Work</a>
+                </div>
+            </div>
+        </div>
+        <!-- Decorative blobs for depth -->
+        <div class="hero-decor pointer-events-none" aria-hidden="true">
+            <span class="blob b1"></span>
+            <span class="blob b2"></span>
+            <span class="blob b3"></span>
+        </div>
+    </section>
+
+    <!-- ================= SECTION 2: BIO & DETAILS ================= -->
+    <section id="about" class="bg-cream pt-24 pb-16 px-6 md:p-12 max-w-7xl mx-auto">
+        <div class="flex justify-between items-center w-full mb-16 pb-4">
+            <div></div>
+            <div class="flex items-center space-x-6">
+                <a href="https://wa.me/918103033594?text=Hi%20Kaushiki%2C%20I%27d%20like%20to%20connect." target="_blank" rel="noopener noreferrer" class="bg-accent-pink text-white font-semibold px-4 py-1.5 rounded-full text-xs hover:opacity-90 transition">Get in touch!</a>
+            </div>
+        </div>
+
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-start">
+            <!-- Left Column -->
+            <div class="lg:col-span-6 space-y-6">
+                <h2 class="font-serif-custom text-5xl md:text-7xl font-extrabold text-dark-pink leading-none">
+                    Hello,<br>I'm Kaushiki !
+                </h2>
+                <p class="text-sm md:text-base text-dark-pink/80 leading-relaxed max-w-xl font-sans">
+                    I am an independent UI Architect and Graphic Innovator with widespread production experience in cross-functional media platforms. Currently designing responsive systems and interactive interfaces that balance technical performance with bold, aesthetic clarity.
+                </p>
+                
+                <!-- Highly Visible LinkedIn Button Integration -->
+                <div class="pt-2">
+                    <a href="https://linkedin.com/in/kaushiki" target="_blank" class="inline-flex items-center space-x-3 bg-white border-2 border-accent-pink text-dark-pink px-6 py-3 rounded-full font-bold text-sm shadow-md hover:bg-accent-pink hover:text-white transition-all duration-300">
+                        <img src="https://images.unsplash.com/photo-1560179707-f14e90ef3623?auto=format&fit=crop&w=40&h=40&q=80" alt="LinkedIn Mini" class="w-5 h-5 rounded-full object-cover">
+                        <span>linkedin.com/in/kaushiki</span>
+                    </a>
+                </div>
+
+                <!-- EDUCATION -->
+                <div id="resume" class="pt-12 space-y-6">
+                    <h3 class="font-serif-custom text-3xl font-extrabold italic border-b border-pink-900/20 pb-2 text-dark-pink">Education</h3>
+                    <div class="space-y-6">
+                        <div class="flex items-start space-x-4">
+                            <span class="text-accent-pink text-lg mt-1">✦</span>
+                            <div>
+                                <span class="font-bold font-mono text-xs text-accent-pink block">2024 - 2028</span>
+                                <h4 class="font-bold text-base text-dark-pink">University Institute of Technology, RGPV</h4>
+                                <p class="text-xs text-dark-pink/70">Bachelor of Technology in Electrical and Electronics Engineering</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- EXPERIENCE -->
+                <div class="experience-box p-6 md:p-8 rounded-xl shadow-md text-white mt-8 space-y-6 reveal">
+                    <h3 class="font-serif-custom text-3xl font-extrabold">Professional Focus</h3>
+                    <div class="space-y-4 border-l-2 border-white/30 pl-4 ml-2">
+                        <div class="relative space-y-4">
+                            <div class="flex items-start gap-3">
+                                <span class="text-accent-pink text-[14px] mt-1">•</span>
+                                <div>
+                                    <span class="font-mono text-xs font-bold block opacity-70">Head Designer</span>
+                                    <h4 class="font-bold text-sm text-pink-100">Abhivyakti Magazine</h4>
+                                </div>
+                            </div>
+
+                            <div class="flex items-start gap-3">
+                                <span class="text-accent-pink text-[14px] mt-1">•</span>
+                                <div>
+                                    <span class="font-mono text-xs font-bold block opacity-70">Graphic Design Intern</span>
+                                    <h4 class="font-bold text-sm text-pink-100">Saute Digital</h4>
+                                </div>
+                            </div>
+
+                            <div class="flex items-start gap-3">
+                                <span class="text-accent-pink text-[14px] mt-1">•</span>
+                                <div>
+                                    <span class="font-mono text-xs font-bold block opacity-70">Designing Team</span>
+                                    <h4 class="font-bold text-sm text-pink-100">Rescue Routes</h4>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="flex flex-wrap gap-2 pt-2">
+                        <span class="skill-tag text-[10px] uppercase font-mono px-3 py-1 rounded-full">#Creativity</span>
+                        <span class="skill-tag text-[10px] uppercase font-mono px-3 py-1 rounded-full">#SystemDesign</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Right Column with Dynamic Background Frame -->
+            <div class="lg:col-span-6 relative flex flex-col items-center lg:items-end">
+                <div class="relative w-full max-w-sm aspect-[3/4] display-card rounded-xl overflow-hidden shadow-xl p-6 flex flex-col justify-end">
+                    <!-- Background Image replacing solid color -->
+                    <img src="image/Screenshot (261).png" alt="Kaushiki Creative Work Showcase" class="absolute inset-0 w-full h-full object-cover mix-blend-luminosity opacity-40">
+                    <div class="absolute inset-0 bg-gradient-to-b from-[#2D0B14]/80 via-[#2D0B14]/40 to-[#1F050D]/95"></div>
+
+                    <div id="contact" class="bg-black/95 text-white p-4 rounded-lg space-y-2 font-mono text-xs border border-pink-500/30 z-10 shadow-2xl w-full max-w-[90%]">
+                        <p class="font-serif-custom text-lg text-accent-pink not-italic font-bold">Contact</p>
+                        <p class="flex items-center gap-2"><span class="text-accent-pink">📍</span> New Delhi, India</p>
+                        <p class="flex items-center gap-2"><span class="text-accent-pink">✉️</span> kaushiki@designstudio.com</p>
+                        <p class="flex items-center gap-2"><span class="text-accent-pink">🌐</span> portfolio.kaushiki.design</p>
+                    </div>
+                </div>
+
+                <!-- Technical Skills -->
+                <div id="skills" class="w-full max-w-sm mt-8 space-y-6">
+                    <h3 class="font-serif-custom text-2xl font-extrabold uppercase tracking-tight text-accent-pink border-b border-pink-900/20 pb-1">Technical Skills</h3>
+                    <div class="grid grid-cols-2 gap-4">
+                        <div>
+                            <h4 class="font-bold text-xs uppercase text-dark-pink/60 tracking-wider mb-3">Software Suite</h4>
+                            <div class="flex flex-wrap gap-2">
+                                <div class="software-icon-chip"><img src="https://images.unsplash.com/photo-1618005182384-a83a8bd57fbe?auto=format&fit=crop&w=40&h=40&q=80" alt="Ps" class="w-8 h-8 rounded object-cover border border-pink-300"></div>
+                                <div class="software-icon-chip"><img src="https://images.unsplash.com/photo-1620641788421-7a1c342ea42e?auto=format&fit=crop&w=40&h=40&q=80" alt="Ai" class="w-8 h-8 rounded object-cover border border-pink-300"></div>
+                            </div>
+                        </div>
+                        <div>
+                            <h4 class="font-bold text-xs uppercase text-dark-pink/60 tracking-wider mb-3">UI/UX Design</h4>
+                            <ul class="text-xs font-mono space-y-1 text-dark-pink/80">
+                                <li>Figma</li>
+                                <li>Photoshop</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ================= SECTION 3: WORK / PORTFOLIO SHOWCASE ================= -->
+    <section id="work" class="bg-cream pb-24 px-6 md:p-12 max-w-7xl mx-auto border-t border-pink-900/10 pt-16">
+        
+        <!-- Section Header -->
+        <div class="flex flex-col md:flex-row justify-between items-start md:items-end w-full mb-12 gap-4">
+            <div>
+                <span class="font-mono text-xs uppercase tracking-widest text-accent-pink font-bold block mb-2">// Selected Case Studies</span>
+                <h2 class="font-serif-custom text-4xl md:text-6xl font-extrabold text-dark-pink leading-none">
+                    Featured Work
+                </h2>
+            </div>
+            <p class="text-xs md:text-sm text-dark-pink/60 max-w-xs font-mono">
+                A collection of responsive products, user interface systems, and brand architectures built for digital platforms.
+            </p>
+        </div>
+
+        <!-- Editorial Work Grid -->
+        <div class="grid grid-cols-1 md:grid-cols-12 gap-8">
+            
+            <!-- Project 1: Large Feature (Spans 7 columns) -->
+            <div class="md:col-span-7 group cursor-pointer space-y-4 reveal reveal-left">
+                <a href="https://drive.google.com/drive/folders/1UO7gmBMO7ZdeBFG9r2bgHUGPlyz9uh9T" target="_blank" rel="noopener" class="block">
+                    <div class="work-image-wrapper reveal relative aspect-[16/10] w-full rounded-xl overflow-hidden bg-dark-pink shadow-md">
+                        <img src="https://images.unsplash.com/photo-1618005182384-a83a8bd57fbe?auto=format&fit=crop&w=1000&q=80" 
+                             alt="Personal Projects" 
+                             class="w-full h-full object-cover filter contrast-105 transition-all duration-500 group-hover:scale-105 group-hover:brightness-90">
+                        
+                        <div class="absolute top-4 left-4">
+                            <span class="bg-black/80 text-white font-mono text-[10px] uppercase px-3 py-1 rounded-full tracking-wider backdrop-blur-sm">
+                                Personal Projects
+                            </span>
+                        </div>
+                    </div>
+                    <div class="flex justify-between items-start pt-2">
+                        <div>
+                            <h3 class="font-serif-custom text-2xl font-bold text-dark-pink group-hover:text-accent-pink transition">Personal Projects</h3>
+                            <p class="text-xs text-dark-pink/70 font-sans mt-1">Selected independent experiments and case studies.</p>
+                        </div>
+                        <span class="text-accent-pink font-mono text-xl transform group-hover:translate-x-1 transition-transform">↗</span>
+                    </div>
+                </a>
+            </div>
+
+            <!-- Project 2: Side Accent (Spans 5 columns) -->
+            <div class="md:col-span-5 group cursor-pointer space-y-4 reveal reveal-right">
+                <a href="https://drive.google.com/drive/folders/1WtJqYd1y6_-XSX0Ej_GB1suf-m_O0KVP" target="_blank" rel="noopener" class="block">
+                    <div class="work-image-wrapper reveal relative aspect-[4/3] w-full rounded-xl overflow-hidden bg-dark-pink shadow-md">
+                        <img src="https://images.unsplash.com/photo-1614036417651-efe5912149d8?auto=format&fit=crop&w=800&q=80" 
+                             alt="Brand identity" 
+                             class="w-full h-full object-cover filter contrast-105 transition-all duration-500 group-hover:scale-105 group-hover:brightness-90">
+                        
+                        <div class="absolute top-4 left-4">
+                            <span class="bg-black/80 text-white font-mono text-[10px] uppercase px-3 py-1 rounded-full tracking-wider backdrop-blur-sm">
+                                Brand identity
+                            </span>
+                        </div>
+                    </div>
+                    <div class="flex justify-between items-start pt-2">
+                        <div>
+                            <h3 class="font-serif-custom text-2xl font-bold text-dark-pink group-hover:text-accent-pink transition">Brand identity</h3>
+                            <p class="text-xs text-dark-pink/70 font-sans mt-1">Visual branding projects and identity systems.</p>
+                        </div>
+                        <span class="text-accent-pink font-mono text-xl transform group-hover:translate-x-1 transition-transform">↗</span>
+                    </div>
+                </a>
+            </div>
+
+            <!-- Project 3: Bottom Left Accent (Spans 5 columns) -->
+            <div class="md:col-span-5 group cursor-pointer space-y-4 reveal reveal-left">
+                <a href="https://drive.google.com/drive/folders/1xFR2O_fq-sUsqp0ldDM6cyHowuj_mhwp" target="_blank" rel="noopener" class="block">
+                    <div class="work-image-wrapper reveal relative aspect-[4/3] w-full rounded-xl overflow-hidden bg-dark-pink shadow-md">
+                        <img src="https://images.unsplash.com/photo-1620641788421-7a1c342ea42e?auto=format&fit=crop&w=800&q=80" 
+                             alt="Layouts and Editorials" 
+                             class="w-full h-full object-cover filter contrast-105 transition-all duration-500 group-hover:scale-105 group-hover:brightness-90">
+                        
+                        <div class="absolute top-4 left-4">
+                            <span class="bg-black/80 text-white font-mono text-[10px] uppercase px-3 py-1 rounded-full tracking-wider backdrop-blur-sm">
+                                Layouts & Editorials
+                            </span>
+                        </div>
+                    </div>
+                    <div class="flex justify-between items-start pt-2">
+                        <div>
+                            <h3 class="font-serif-custom text-2xl font-bold text-dark-pink group-hover:text-accent-pink transition">Layouts & Editorials</h3>
+                            <p class="text-xs text-dark-pink/70 font-sans mt-1">Editorial layouts, print and digital spreads.</p>
+                        </div>
+                        <span class="text-accent-pink font-mono text-xl transform group-hover:translate-x-1 transition-transform">↗</span>
+                    </div>
+                </a>
+            </div>
+
+            <!-- Project 4: Bottom Right Feature (Spans 7 columns) -->
+            <div class="md:col-span-7 group cursor-pointer space-y-4 reveal reveal-right">
+                <a href="https://drive.google.com/drive/folders/1AnRHZQ_zvoJsk7aKy4fqqj4PEzNjUXZa" target="_blank" rel="noopener" class="block">
+                    <div class="work-image-wrapper reveal relative aspect-[16/10] w-full rounded-xl overflow-hidden bg-dark-pink shadow-md">
+                        <img src="https://images.unsplash.com/photo-1541701494587-cb58502866ab?auto=format&fit=crop&w=1000&q=80" 
+                             alt="Social Media Graphics" 
+                             class="w-full h-full object-cover filter contrast-105 transition-all duration-500 group-hover:scale-105 group-hover:brightness-90">
+                        
+                        <div class="absolute top-4 left-4">
+                            <span class="bg-black/80 text-white font-mono text-[10px] uppercase px-3 py-1 rounded-full tracking-wider backdrop-blur-sm">
+                                Social Media Graphics
+                            </span>
+                        </div>
+                    </div>
+                    <div class="flex justify-between items-start pt-2">
+                        <div>
+                            <h3 class="font-serif-custom text-2xl font-bold text-dark-pink group-hover:text-accent-pink transition">Social Media Graphics</h3>
+                            <p class="text-xs text-dark-pink/70 font-sans mt-1">Campaign visuals and social content assets.</p>
+                        </div>
+                        <span class="text-accent-pink font-mono text-xl transform group-hover:translate-x-1 transition-transform">↗</span>
+                    </div>
+                </a>
+            </div>
+
+        </div>
+
+        <!-- Bottom Call-to-action block -->
+        <div class="mt-16 connect-section relative p-8 rounded-xl text-center border border-pink-500/15 max-w-3xl mx-auto space-y-4 overflow-hidden">
+            <span class="absolute -top-6 left-6 text-6xl text-accent-pink opacity-10 transform rotate-12">✦</span>
+            <h4 class="font-serif-custom text-3xl md:text-2xl text-white font-bold">Let's connect</h4>
+            <p class="text-sm md:text-xs text-pink-200/70 max-w-md mx-auto font-sans">I am open to contract roles and experimental digital art assignments on an international level.</p>
+            <div class="pt-2">
+                <a href="https://wa.me/918103033594?text=Hi%20Kaushiki%2C%20I%27d%20like%20to%20discuss%20a%20project." target="_blank" rel="noopener noreferrer" class="cta-connect inline-block bg-accent-pink text-white font-mono text-xs uppercase tracking-wider font-bold px-6 py-3 rounded-full hover:scale-105 transition-all duration-200">
+                    Let's connect ✦
+                </a>
+            </div>
+            <span class="absolute -bottom-8 right-8 text-7xl text-accent-pink opacity-6 transform -rotate-6">✦</span>
+        </div>
+
+    </section>
+
+    <!-- ================================= FOOTER ================================= -->
+    <footer class="footer-container text-white py-12 px-6 border-t border-pink-500/20">
+        <div class="max-w-7xl mx-auto flex flex-col md:flex-row justify-between items-center gap-6">
+            <div class="flex items-center space-x-3 font-serif-custom text-xl font-bold tracking-wide">
+                <span class="text-accent-pink text-2xl">✦</span>
+                <span>Kaushiki Design</span>
+            </div>
+            <div class="flex space-x-6 text-xs uppercase tracking-wider font-mono text-pink-200">
+                <a href="#about" class="hover:text-white transition">About</a>
+                <a href="#resume" class="hover:text-white transition">Resume</a>
+                <a href="#work" class="hover:text-white transition">Work</a>
+            </div>
+            <div class="text-xs text-pink-200/60 font-sans text-center md:text-right">
+                <p>© 2026 Kaushiki Portfolio. Crafted with premium layout elements.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
